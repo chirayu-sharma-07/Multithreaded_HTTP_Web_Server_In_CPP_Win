@@ -1,0 +1,1 @@
+g++ test.cpp -static -o test.exe -I..\..\include -lcs_web_projector -L ..\..\lib -lws2_32

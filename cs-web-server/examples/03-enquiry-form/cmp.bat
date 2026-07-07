@@ -1,0 +1,1 @@
+g++ -static myapp.cpp -o myapp.exe -I ..\..\include -L ..\..\lib -lcs_web_projector -l ws2_32
